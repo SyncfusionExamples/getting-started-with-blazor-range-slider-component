@@ -2,7 +2,7 @@
 
 ## Overview
 
-This sample demonstrates how to use the Syncfusion [Blazor Range Slider](https://www.syncfusion.com/blazor-components/blazor-range-slider) component in a  The implementation showcases a range-based slider with configurable limits, always visible tooltips, tick customization, built-in increment and decrement buttons, and custom CSS styling for slider handles. It serves as a practical reference for implementing controlled range selection scenarios while providing a customizable user experience.
+This sample demonstrates how to use the Syncfusion [Blazor Range Slider](https://www.syncfusion.com/blazor-components/blazor-range-slider) component in a Blazor WebAssembly application. The implementation showcases a range-based slider with configurable limits, always visible tooltips, tick customization, built-in increment and decrement buttons, and custom CSS styling for slider handles. It serves as a practical reference for implementing controlled range selection scenarios while providing a customizable user experience.
 
 ## Key Features
 
@@ -16,7 +16,7 @@ This sample demonstrates how to use the Syncfusion [Blazor Range Slider](https:/
 ## Prerequisites
 
 - [Visual Studio 2022](https://visualstudio.microsoft.com/vs/) or [Visual Studio Code](https://code.visualstudio.com/)
-- [.NET SDK](https://dotnet.microsoft.com/en-us/download/dotnet) compatible with the project's target framework
+- [.NET 10 SDK](https://dotnet.microsoft.com/download/dotnet/10.0)
 
 ## How to Run the Project
 
@@ -32,37 +32,31 @@ This sample demonstrates how to use the Syncfusion [Blazor Range Slider](https:/
 
 1. Open the repository folder in Visual Studio Code.
 2. Open the integrated terminal.
-3. Navigate to the `Server` project directory:
-
-```bash
-cd Server 
-```
-
-4. Restore project dependencies:
+3. Restore project dependencies:
 
 ```bash
 dotnet restore
 ```
 
-5. Run the application:
+4. Run the application:
 
 ```bash
 dotnet run
 ```
 
-6. Open the local URL displayed in the terminal after the application starts.
+5. Open the local URL displayed in the terminal after the application starts.
 
 ## Project Structure
 
-- `GettingStarted.sln` — Visual Studio solution file containing the sample projects.
+- `GettingStarted.sln` — Visual Studio solution file.
 
-- `Client/` — Contains the Blazor WebAssembly client application.
+- `GettingStarted.csproj` — Blazor WebAssembly project file targeting .NET 10.
 
-- `Client/Pages/Index.razor` — Demonstrates the Range Slider component with buttons, tooltips, ticks, limits, and custom styling.
-  
-- `Server/` — Hosts and serves the Blazor WebAssembly application.
+- `Pages/Index.razor` — Demonstrates the Range Slider component with buttons, tooltips, ticks, limits, and custom styling.
 
-- `Shared/` — Contains shared models and resources used by both the Client and Server projects.
+- `Layout/` — Contains the main layout and navigation menu.
+
+- `wwwroot/` — Contains the host page (`index.html`) and static assets.
 
 ## Support and Feedback
 
